@@ -43,4 +43,3 @@ Stay tuned for what's next!
 **NEXIUM GAMES**
 
 *Pixel Games to Another Limit.*
-(members: MinecraftOJ, ChatGPT, Claude)
