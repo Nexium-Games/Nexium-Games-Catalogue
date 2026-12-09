@@ -1,3 +1,30 @@
+
+# 📧 Nexium Games – Official Contact Directory
+
+For enquiries, submissions and support, please use the appropriate email address below.
+
+| Email Address | Department | Purpose |
+|---|---|---|
+| gamethemes@nexius.uk | Game Themes | Submit game themes, ideas and concepts. |
+| support@nexius.uk | Support | Complaints, technical issues and assistance. |
+| entry@nexius.uk | Game Entries | Free game entry events held every Saturday. |
+| assetsdirect@nexius.uk | Custom Assets | Direct discussions about custom game assets. |
+| offuse@nexius.uk | General Enquiries | Off-topic messages and general enquiries. |
+| wrongemail@nexius.uk | Incorrect Department | Messages sent to the wrong email department. |
+
+## Important Information
+
+- Please use the correct email address for your enquiry.
+- Messages sent to the wrong department may be redirected.
+- Do not send duplicate enquiries to multiple departments.
+- Saturday free-game entries are subject to the applicable entry rules.
+
+---
+
+**Nexium Games**  
+*Games, creativity and community.*
+
+
 # 🎮 NEXIUM GAMES
 ### Pixel Games to Another Limit.
 
