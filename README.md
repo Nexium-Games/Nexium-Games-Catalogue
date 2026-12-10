@@ -1,4 +1,4 @@
-1# 🎮 NEXIUM GAMES
+# 🎮 NEXIUM GAMES
 ### Pixel Games to Another Limit.
 
 Welcome to **Nexium Games** — a gaming project dedicated to pixel-style games, unique experiences and creative adventures.
